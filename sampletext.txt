@@ -1,0 +1,8 @@
+Hello world from Python
+This is line two
+Python is amazing for learning
+I am building my first file reader
+The quick brown fox jumps over the lazy dog
+Another line here for testing
+The word "the" appears multiple times
+Final line of the sample file
