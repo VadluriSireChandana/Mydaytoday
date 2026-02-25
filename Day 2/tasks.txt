@@ -1,0 +1,70 @@
+Task 1: Add Comments to Yesterday's Code (15 mins)
+
+ Open task2_fixed.py
+ Add comment explaining with open()
+ Add comment explaining .read()
+ Add comment explaining .split()
+ Add comment explaining len()
+ Run it to confirm it works
+
+Task 2: Create Test Files (10 mins)
+
+ Check if sampletext.txt exists with 8 lines
+ Create test2.txt with 5 lines (I gave you content above)
+ Verify both files are in your Day1 folder
+
+
+
+Task 3: Create Skeleton Code (10 mins)
+
+ Create new file: task3_count_lines.py
+ Add TODO comments for each step
+ Save it (ready to fill in tonight)
+
+
+Task 4: Python Practice Quiz (15 mins)
+Create practice.py and complete:
+
+ Create a list of 5 numbers
+ Print each number with its index using a loop
+ Create a dictionary with 3 name:age pairs
+ Loop through dictionary and print each person
+ Take user input using input() and print it
+
+🔥 MAIN TASKS (Tonight 8:00-9:30 PM)
+Task 2B: Review & Understand (20 mins)
+
+ Re-read your commented code from Task 1
+ Explain out loud what each line does
+ Run it 3 times with different files
+ Can you explain it without looking? (Self-test)
+
+
+Task 3: Line Counter (70 mins)
+Step 1 (15 mins):
+
+ Open file with with open()
+ Read lines with readlines()
+ Count with len()
+ Print total
+ TEST IT
+
+Step 2 (20 mins):
+
+ Add for loop with range()
+ Print each line with line number
+ Use .strip() to remove \n
+ TEST IT
+
+Step 3 (20 mins):
+
+ Rewrite loop using enumerate()
+ Make output prettier with separators
+ TEST IT
+
+Step 4 (15 mins):
+
+ Add try/except for FileNotFoundError
+ Test with wrong filename
+ Verify error message shows
+ TEST IT

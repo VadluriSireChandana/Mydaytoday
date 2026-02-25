@@ -1,0 +1,21 @@
+Task 1: Read file, print it
+
+Learn: with open(), .read()
+
+Task 2: Count lines
+
+Learn: .readlines(), len(), loops
+
+Task 3: Search for word
+
+Learn: conditionals, string methods
+
+Task 4: Count word frequency
+
+Learn: dictionaries, string splitting
+
+Task 5: Build your own tool combining everything
+
+Learn: HOW TO THINK through problems
+
+
